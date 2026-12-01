@@ -227,13 +227,8 @@ const { section } = Astro.props;
 				{tools.map((tool) => (
 					<li class="tool-card">
 						<span class={`tool-icon tool-icon-${tool.className}`} aria-hidden="true">
-							{tool.className === 'figma' ? (
-								<>
-									<span></span><span></span><span></span><span></span><span></span>
-								</>
-							) : (
-								tool.initials
-							)}
+							{tool.initials}
+							
 						</span>
 						<span class="tool-name">{tool.name}</span>
 					</li>
