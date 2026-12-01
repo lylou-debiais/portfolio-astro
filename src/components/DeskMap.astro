@@ -1,0 +1,32 @@
+---
+import sections from '../database/sections.json';
+---
+
+<figure class="desk-map">
+	<img
+		src="/images/bureau-illustration.jpg"
+		alt="Un bureau de création avec un ordinateur, des crayons et un carnet."
+		width="640"
+		height="400"
+		fetchpriority="high"
+	/>
+
+	<nav class="desk-hotspots" aria-label="Choisir une section depuis le bureau">
+		{sections.map((section) => (
+			<a
+				class="desk-hotspot"
+				href={section.href}
+				style={`--spot-x: ${section.x}%; --spot-y: ${section.y}%;`}
+				aria-label={`${section.number} ${section.label}`}
+			>
+				<span class="desk-hotspot-number">{section.number}</span>
+				<span class="desk-hotspot-label" aria-hidden="true">
+					{section.slug === 'passions' && (
+						<img class="desk-racket" src="/images/ping-pong-racket.svg" alt="" />
+					)}
+					{section.label}
+				</span>
+			</a>
+		))}
+	</nav>
+</figure>

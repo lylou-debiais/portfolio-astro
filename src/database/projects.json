@@ -1,23 +1,398 @@
 [
-    {
-        "slug": "projet-1",
-        "name": "Projet 1",
-        "description": "Courte description du premier projet.",
-        "image": "https://placehold.co/600x400?text=Projet+1",
-        "technologies": ["HTML", "CSS"]
-    },
-    {
-        "slug": "projet-2",
-        "name": "Projet 2",
-        "description": "Courte description du deuxième projet.",
-        "image": "https://placehold.co/600x400?text=Projet+2",
-        "technologies": ["JavaScript"]
-    },
-    {
-        "slug": "projet-3",
-        "name": "Projet 3",
-        "description": "Courte description du troisième projet.",
-        "image": "https://placehold.co/600x400?text=Projet+3",
-        "technologies": ["PHP", "MySQL"]
-    }
+	{
+		"slug": "le-son-prend-forme",
+		"number": "07",
+		"name": "Le son prend forme.",
+		"category": "Illustration PSD",
+		"subtitle": "SAÉ 5.Crea.01 — Série de visuels pour la fédération Hiero",
+		"description": "Une série de quatre photomontages intrigants pour annoncer les programmes de concerts 2026 à Limoges.",
+		"image": "/images/project-1.png",
+		"technologies": ["Illustration", "Photoshop"],
+		"details": {
+			"target": "Créer une série de visuels singuliers et reconnaissables, capables de se démarquer parmi les flyers classiques tout en affirmant l’identité indépendante de Hiero.",
+			"realization": "J’ai imaginé quatre visuels de communication pour les éditions trimestrielles du flyer Hiero 2026. La série repose sur des personnages hybrides issus de photomontages, mêlant références pop, humour, étrangeté et clins d’œil à Limoges.",
+			"objectives": [
+				"Analyser la communication existante de la fédération Hiero et sa cible",
+				"Créer quatre visuels cohérents pour les programmes de concerts 2026",
+				"Construire une direction artistique inspirée des photomontages intrigants de Hiero",
+				"Intégrer des références pop culture, du fun et une dimension décalée",
+				"Glisser des références locales à Limoges : porcelaine, architecture ou basket",
+				"Préparer les compositions pour une impression de qualité sur flyer"
+			],
+			"question": "Comment traduire l’énergie d’une programmation musicale en quatre images hybrides, fun et décalées, ancrées dans la culture locale de Limoges ?",
+			"steps": [
+				"Rechercher la communication précédente de Hiero, les artistes programmés et des références visuelles",
+				"Faire des recherches photographiques, des croquis de poses et sélectionner des intentions pour la série",
+				"Créer une illustration principale servant de référence aux trois déclinaisons",
+				"Détourer les photographies et assembler les personnages hybrides dans Photoshop",
+				"Travailler les brushes, textures, filtres, effets et la colorimétrie",
+				"Organiser les calques pour conserver un fichier source Photoshop exploitable",
+				"Tester la mise en page et intégrer les quatre visuels dans le flyer Hiero",
+				"Affiner les créations à partir des retours extérieurs et de l’intervenant"
+			],
+			"skills": [
+				"Adobe Photoshop",
+				"Photomontage",
+				"Illustration",
+				"Direction artistique",
+				"Série graphique",
+				"Détourage",
+				"Brush",
+				"Texture",
+				"Colorimétrie",
+				"Organisation des calques",
+				"Print Design",
+				"Mise en page"
+			],
+			"links": [
+				{
+					"label": "Site de la fédération Hiero",
+					"url": "https://www.hierolimoges.fr/"
+				}
+			],
+			"documents": [
+				{
+					"label": "Étapes de création",
+					"url": "https://lylou-debiais.github.io/Portfolio_Lylou_Debiais/assets/sae501/sae501-etapes-creation.pdf"
+				},
+				{
+					"label": "Flyers Hiero",
+					"url": "https://lylou-debiais.github.io/Portfolio_Lylou_Debiais/assets/sae501/sae501-flyers.pdf"
+				}
+			]
+		}
+	},
+	{
+		"slug": "les-metiers-de-la-ceramique",
+		"number": "06",
+		"name": "Les métiers de la céramique.",
+		"category": "Illustration",
+		"subtitle": "SAÉ 5.Crea.01 — Création d’une série d’illustrations",
+		"description": "Un kit d’illustrations inclusif et actuel pour faire découvrir les métiers de la céramique à Limoges.",
+		"image": "/images/project-2.png",
+		"technologies": ["Illustration"],
+		"details": {
+			"target": "Dépasser l’image générique pour construire une réponse illustrée singulière, cohérente et directement exploitable par un office de tourisme.",
+			"realization": "J’ai conçu une série de personnages en activité — créateur, chercheur, technicien — autour du parcours des métiers de la céramique. Le kit a été pensé pour être décliné sur un flyer A6, des supports print et numériques, les réseaux sociaux et du motion design.",
+			"objectives": [
+				"Expérimenter des techniques et méthodologies d’illustration",
+				"Créer une série de personnages sans décor, cohérente et inclusive",
+				"Développer une direction artistique actuelle, qualitative et attractive",
+				"Préparer une mise en situation sur le verso d’un flyer A6",
+				"Formaliser une charte d’utilisation avec les codes couleurs, marges et interdictions",
+				"Documenter les recherches, tests, déclinaisons et cycles d’affinage"
+			],
+			"question": "Comment créer une série d’illustrations vivante et homogène pour valoriser les métiers de la céramique auprès d’un public touristique français et international ?",
+			"steps": [
+				"Faire des recherches photographiques, des références de styles et des croquis de poses",
+				"Tester des techniques et réaliser un prototype dans Adobe Illustrator, puis travailler l’image dans Photoshop",
+				"Créer une illustration principale et la décliner en série de personnages et situations",
+				"Mettre en situation avec le texte « Parcours des métiers de la céramique » et le logo de l’Office de Tourisme",
+				"Concevoir une charte d’utilisation du kit : CMJN/RVB, marges, proportions et usages",
+				"Prendre en compte les regards extérieurs et affiner les choix graphiques",
+				"Indiquer l’usage de l’IA à chaque phase grâce aux mentions NIA, GIA ou AIA"
+			],
+			"skills": [
+				"Illustration",
+				"Adobe Illustrator",
+				"Adobe Photoshop",
+				"Direction artistique",
+				"Série graphique",
+				"Print Design",
+				"Mise en page",
+				"Charte graphique",
+				"Recherche visuelle",
+				"Création de personnages"
+			],
+			"documents": [
+				{
+					"label": "Illustrations finalisées",
+					"url": "https://lylou-debiais.github.io/Portfolio_Lylou_Debiais/assets/sae501/sae501-illustrations-finales.pdf"
+				},
+				{
+					"label": "Charte d’utilisation",
+					"url": "https://lylou-debiais.github.io/Portfolio_Lylou_Debiais/assets/sae501/sae501-charte-utilisation.pdf"
+				},
+				{
+					"label": "Étapes de création",
+					"url": "https://lylou-debiais.github.io/Portfolio_Lylou_Debiais/assets/sae501/sae501-etapes-creation-completes.pdf"
+				},
+				{
+					"label": "Flyer A6",
+					"url": "https://lylou-debiais.github.io/Portfolio_Lylou_Debiais/assets/sae501/sae501-flyer.pdf"
+				}
+			]
+		}
+	},
+	{
+		"slug": "le-phare-une-nouvelle-lumiere",
+		"number": "08",
+		"name": "Le Phare, une nouvelle lumière.",
+		"category": "Stage · UX/UI Design",
+		"subtitle": "Stage de 2ème année — Refonte du site du Phare",
+		"description": "Refonte UX/UI et intégration Wix du site d’un espace de coworking et de culture à Limoges.",
+		"image": "/images/project-3.png",
+		"technologies": ["UX/UI", "Wix"],
+		"details": {
+			"target": "Moderniser l’image du Phare, clarifier son offre et améliorer le parcours utilisateur sur tous les supports.",
+			"realization": "J’ai participé à la refonte complète du site vitrine du Phare, de l’audit ergonomique à l’intégration finale sur Wix. J’ai également conçu un système d’icônes pour structurer les différentes offres du lieu.",
+			"objectives": [
+				"Moderniser l’image numérique de l’entreprise",
+				"Clarifier les offres de coworking, d’événements et de privatisation",
+				"Améliorer l’ergonomie et le parcours utilisateur",
+				"Adapter l’expérience aux ordinateurs et aux mobiles",
+				"Mettre en place une base cohérente pour le référencement naturel"
+			],
+			"question": "Comment rendre l’offre du Phare plus lisible et son site plus cohérent avec l’expérience proposée dans le lieu ?",
+			"steps": [
+				"Auditer cinq pages avec les critères ergonomiques de Bastien & Scapin et identifier 16 problèmes d’utilisabilité",
+				"Réaliser un benchmark, rédiger des User Stories et créer cinq personae cibles",
+				"Concevoir une charte graphique web et un Design System sur Figma",
+				"Créer des icônes dédiées aux espaces, services et usages du Phare",
+				"Réaliser les maquettes desktop et mobile, puis un prototype interactif",
+				"Intégrer et mettre en production un site de neuf pages sur Wix",
+				"Travailler en équipe et prendre en compte les retours professionnels"
+			],
+			"skills": [
+				"UX/UI Design",
+				"Figma",
+				"Audit ergonomique",
+				"User Stories",
+				"Personae",
+				"Design System",
+				"Prototypage",
+				"Wix",
+				"Responsive Design",
+				"Création d’icônes",
+				"Référencement naturel"
+			],
+			"links": [
+				{
+					"label": "Visiter le site du Phare",
+					"url": "https://www.lephare-limoges.com/"
+				}
+			],
+			"documents": [
+				{
+					"label": "Rapport de stage",
+					"url": "https://lylou-debiais.github.io/Portfolio_Lylou_Debiais/assets/stage/stage-le-phare-rapport.pdf"
+				},
+				{
+					"label": "Soutenance de stage",
+					"url": "https://lylou-debiais.github.io/Portfolio_Lylou_Debiais/assets/stage/stage-le-phare-soutenance.pdf"
+				}
+			]
+		}
+	},
+	{
+		"slug": "le-soin-du-parcours",
+		"number": "01",
+		"name": "Le soin du parcours.",
+		"category": "UX/UI Design",
+		"subtitle": "SAÉ 3.01 — Click & Collect UX/UI",
+		"description": "Conception d'une expérience click & collect claire et accessible.",
+		"image": "/images/project-4.png",
+		"technologies": ["UX/UI", "Click & Collect"],
+		"details": {
+			"target": "Comprendre, concevoir, développer et entreprendre.",
+			"realization": "J'ai conçu les parcours utilisateurs et les interfaces d'un service click & collect, de la recherche produit à la confirmation de commande.",
+			"objectives": [
+				"Analyser les besoins et les usages",
+				"Structurer un parcours click & collect",
+				"Concevoir une interface cohérente",
+				"Prototyper et tester les écrans"
+			],
+			"question": "Comment proposer un parcours d'achat simple et agréable à chaque étape ?",
+			"steps": [
+				"Réaliser un benchmark et analyser les utilisateurs",
+				"Définir l'arborescence et les parcours principaux",
+				"Créer des maquettes Figma desktop et mobile",
+				"Réaliser un prototype interactif et formuler des recommandations d'accessibilité"
+			],
+			"skills": [
+				"UX/UI Design",
+				"Figma",
+				"CMS",
+				"Responsive Design",
+				"Parcours utilisateur",
+				"Accessibilité"
+			]
+		}
+	},
+	{
+		"slug": "un-autre-terrain-de-jeu",
+		"number": "05",
+		"name": "Un autre terrain de jeu.",
+		"category": "Production multimédia",
+		"subtitle": "SAÉ 4.Créa.02 — Production de contenus multimédia",
+		"description": "Production de contenus audiovisuels variés et innovants adaptés à différents formats et plateformes.",
+		"image": "/images/project-5.png",
+		"technologies": ["Production multimédia"],
+		"details": {
+			"target": "Concevoir, produire, développer et communiquer avec les médias numériques.",
+			"realization": "J'ai développé une marketplace e-commerce immersive intégrée à l'univers d'un jeu vidéo culte, avec contenus audiovisuels, animations interactives et stratégie de communication digitale.",
+			"objectives": [
+				"Concevoir un dispositif multimédia autour d'un univers de jeu vidéo",
+				"Produire un site e-commerce inspiré de Leboncoin ou Vinted",
+				"Adapter l'expérience à l'univers du jeu",
+				"Définir une stratégie de communication digitale et réseaux sociaux",
+				"Créer des contenus en français et en anglais"
+			],
+			"question": "Comment apporter de la plus-value à une campagne de communication en produisant un ensemble cohérent de médias numériques ?",
+			"steps": [
+				"Étudier l'identité visuelle, les personnages et l'univers du jeu",
+				"Concevoir un site e-commerce fictif en approche diégétique et des maquettes UX/UI complètes",
+				"Créer des modèles 3D avec AFrame",
+				"Réaliser un thème WordPress Block Theme avec WooCommerce",
+				"Créer des vidéos verticales, stories, animations et contenus pour les réseaux sociaux",
+				"Développer une bannière interactive en mini-jeu avec p5.js et p5play",
+				"Travailler en équipe, suivre les livrables et intégrer le projet de façon responsive"
+			],
+			"skills": [
+				"WordPress",
+				"WooCommerce",
+				"HTML/CSS/JS",
+				"AFrame",
+				"p5.js",
+				"p5play",
+				"Responsive Design",
+				"UX/UI Design",
+				"Motion Design",
+				"3D",
+				"Audiovisuel",
+				"Storytelling",
+				"Marketing interactif"
+			],
+			"links": [
+				{
+					"label": "Voir les prototypes Figma",
+					"url": "https://www.figma.com/design/OdkbXMW0lzk7rrsa83MfAp/SA%C3%89-4.Crea.02-%7C-Produire-du-contenu-multim%C3%A9dia?node-id=0-1&t=aqzrFzuV4ozvmIQ1-1"
+				},
+				{
+					"label": "Consulter le site",
+					"url": "https://mmi.unilim.fr/~berkersuzan1/wordpress/"
+				}
+			]
+		}
+	},
+	{
+		"slug": "hors-des-sentiers-battus",
+		"number": "04",
+		"name": "Hors des sentiers battus.",
+		"category": "Communication visuelle",
+		"subtitle": "SAÉ 4.Créa.01 — Campagne de communication visuelle",
+		"description": "Conception d'éléments visuels cohérents pour une campagne de communication globale.",
+		"image": "/images/project-6.png",
+		"technologies": ["Communication visuelle"],
+		"details": {
+			"target": "Analyser, concevoir, communiquer et développer une identité visuelle stratégique.",
+			"realization": "J'ai conçu une identité visuelle complète pour un championnat du monde insolite (course de tondeuses à gazon au Royaume-Uni), avec une campagne bilingue déclinée en print, web et réseaux sociaux.",
+			"objectives": [
+				"Créer une campagne pour un championnat du monde insolite",
+				"Concevoir une identité graphique cohérente et différenciante",
+				"Produire des supports print, web et réseaux sociaux",
+				"Argumenter les choix graphiques et sémiotiques",
+				"Créer une communication bilingue français et anglais"
+			],
+			"question": "Comment définir et exploiter une identité visuelle pour donner du sens à une campagne de communication ?",
+			"steps": [
+				"Travailler en binôme et analyser le contexte, le public et les objectifs",
+				"Réaliser une recherche sémiologique, un benchmark, un moodboard et des pistes créatives",
+				"Créer l'identité complète : logo, typographie, palette et iconographie",
+				"Décliner la campagne en affiches, flyers, brochures, réseaux sociaux, micro-motions et UX/UI",
+				"Rédiger un communiqué de presse et une notice de démarche créative",
+				"Présenter un pitch en anglais devant un comité, en s'appuyant sur le double diamant et le design thinking"
+			],
+			"skills": [
+				"Direction artistique",
+				"Identité visuelle",
+				"Branding",
+				"UX/UI Design",
+				"Motion Design",
+				"Print Design",
+				"Figma",
+				"Sémiotique",
+				"Design Thinking",
+				"Double Diamant",
+				"Pitch oral",
+				"Anglais professionnel"
+			],
+			"links": [
+				{
+					"label": "Voir tout le projet",
+					"url": "https://www.figma.com/design/U3jnVRv1HfpL9bztvx6WoI/SA%C3%89-4.Crea.01?node-id=69-2&t=j3sJ1Da2xkDs6oUq-1"
+				}
+			]
+		}
+	},
+	{
+		"slug": "faire-vivre-la-culture",
+		"number": "02",
+		"name": "Faire vivre la culture.",
+		"category": "Direction artistique",
+		"subtitle": "SAÉ 3.02 — Dispositif de médiation culturelle",
+		"description": "Un dispositif numérique pour rendre une exposition plus vivante et accessible.",
+		"image": "/images/project-7.png",
+		"technologies": ["Direction artistique", "Médiation culturelle"],
+		"details": {
+			"target": "Concevoir une expérience culturelle éditoriale et interactive.",
+			"realization": "J'ai imaginé une identité et un site de médiation culturelle pour accompagner les visiteurs avant, pendant et après leur visite.",
+			"objectives": [
+				"Comprendre un public culturel",
+				"Créer une direction artistique",
+				"Hiérarchiser des contenus éditoriaux",
+				"Décliner le dispositif sur plusieurs supports"
+			],
+			"question": "Comment donner envie de découvrir une exposition grâce au numérique ?",
+			"steps": [
+				"Effectuer une recherche iconographique et créer un moodboard",
+				"Créer une identité graphique et un système typographique",
+				"Réaliser des wireframes et des maquettes responsive",
+				"Présenter et argumenter le dispositif"
+			],
+			"skills": [
+				"Direction artistique",
+				"Web design",
+				"Figma",
+				"Storytelling",
+				"Responsive Design",
+				"Communication"
+			]
+		}
+	},
+	{
+		"slug": "rendre-les-donnees-lisibles",
+		"number": "03",
+		"name": "Rendre les données lisibles.",
+		"category": "Data design",
+		"subtitle": "SAÉ 3.03 — Interface de visualisation de données",
+		"description": "Transformer des données complexes en une interface claire et exploitable.",
+		"image": "/images/project-8.png",
+		"technologies": ["Data design", "Interface"],
+		"details": {
+			"target": "Analyser, structurer et communiquer une information complexe.",
+			"realization": "J'ai conçu un tableau de bord permettant de consulter et comparer des indicateurs boursiers de façon progressive et lisible.",
+			"objectives": [
+				"Identifier les informations essentielles",
+				"Organiser des données complexes",
+				"Concevoir des visualisations utiles",
+				"Rendre l'interface accessible"
+			],
+			"question": "Comment faciliter la compréhension de données financières grâce au design ?",
+			"steps": [
+				"Analyser les données et les besoins",
+				"Définir l'architecture du tableau de bord",
+				"Choisir les visualisations et établir leur hiérarchie",
+				"Réaliser des maquettes et présenter les choix"
+			],
+			"skills": [
+				"Data visualisation",
+				"Figma",
+				"UX/UI Design",
+				"Analyse",
+				"Dashboard",
+				"Présentation"
+			]
+		}
+	}
 ]

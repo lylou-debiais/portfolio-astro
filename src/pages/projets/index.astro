@@ -3,18 +3,38 @@ import Layout from '../../layouts/Layout.astro';
 import projects from '../../database/projects.json';
 ---
 
-<Layout title="Projets - Mon portfolio">
-	<h1>Mes projets</h1>
+<Layout title="Mes réalisations - Mon portfolio" activeSection="Mes réalisations">
+	<section class="projects-page">
+		<p class="eyebrow">Portfolio · 2ème année Création Numérique</p>
+		<h1>Mes réalisations.</h1>
 
-	<ul class="grid gap-4 sm:grid-cols-3">
-		{projects.map((project) => (
-			<li>
-				<a href={`/projets/${project.slug}`}>
-					<img src={project.image} alt={project.name} />
-					<h2>{project.name}</h2>
-					<p>{project.description}</p>
-				</a>
-			</li>
-		))}
-	</ul>
+		<ul class="projects-grid">
+			{projects.map((project) => (
+				<li>
+					<a
+						class="project-card"
+						href={`/projets/${project.slug}`}
+						aria-label={`Découvrir le projet : ${project.name}`}
+					>
+						<img class="project-image" src={project.image} alt="" />
+						<div class="project-card-copy">
+							<div class="project-card-meta">
+								<p class="project-tag">{project.category}</p>
+								<span class="project-number">{project.number}</span>
+							</div>
+							<h2>{project.name}</h2>
+							<p class="project-subtitle">{project.subtitle}</p>
+							<p class="project-description">{project.description}</p>
+						</div>
+					</a>
+				</li>
+			))}
+		</ul>
+
+		<aside class="project-cta">
+			<p class="eyebrow">Une idée, un projet ?</p>
+			<h2>Et si l'on en parlait ?</h2>
+			<a class="button-link" href="/contact">Me contacter <span aria-hidden="true">→</span></a>
+		</aside>
+	</section>
 </Layout>

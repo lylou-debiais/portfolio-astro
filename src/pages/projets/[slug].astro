@@ -16,18 +16,80 @@ export function getStaticPaths() {
 const { project } = Astro.props;
 ---
 
-<Layout title={project.name}>
-	<a href="/projets"> &lt; Retour aux projets</a>
+<Layout title={project.name} activeSection="Mes réalisations">
+	<article class="project-detail">
+		<a class="back-link" href="/projets">← Retour aux projets</a>
+		<header class="project-detail-heading">
+			<p class="eyebrow">{project.category} · 2ème année Création Numérique</p>
+			<div class="project-detail-title">
+				<h1>{project.name}</h1>
+				<span class="project-number project-detail-number">{project.number}</span>
+			</div>
+			<p class="project-detail-subtitle">{project.subtitle}</p>
+		</header>
 
-	<h1>{project.name}</h1>
+		<img class="project-detail-image" src={project.image} alt={`Visuel du projet ${project.name}`} />
 
-	<img src={project.image} />
+		<div class="project-detail-grid">
+			<div class="project-detail-main">
+				<section class="project-detail-section">
+					<p class="eyebrow">Compétences ciblées</p>
+					<p>{project.details.target}</p>
+					<h2>Ce que j'ai réalisé</h2>
+					<p>{project.details.realization}</p>
+					{project.details.links && (
+						<div class="project-action-links">
+							{project.details.links.map((link) => (
+								<a href={link.url} target="_blank" rel="noreferrer">{link.label} ↗</a>
+							))}
+						</div>
+					)}
+				</section>
 
-	<p>{project.description}</p>
+				<blockquote class="project-question">« {project.details.question} »</blockquote>
 
-	<ul>
-		{project.technologies.map((techno) => (
-			<li class="text-sm">{techno}</li>
-		))}
-	</ul>
+				<section class="project-detail-section">
+					<p class="eyebrow">Problématique</p>
+					<h2>Le travail réalisé.</h2>
+					<ul class="project-steps">
+						{project.details.steps.map((step) => <li>{step}</li>)}
+					</ul>
+				</section>
+			</div>
+
+			<aside class="project-objectives">
+				<p class="eyebrow">Objectifs du projet</p>
+				<ul>
+					{project.details.objectives.map((objective) => <li>{objective}</li>)}
+				</ul>
+			</aside>
+		</div>
+
+		{project.details.documents && (
+			<section class="project-documents">
+				<p class="eyebrow">Documents du projet</p>
+				<div class="project-documents-grid">
+					{project.details.documents.map((document) => (
+						<a href={document.url} target="_blank" rel="noreferrer">
+							<span>{document.label}</span>
+							<span aria-hidden="true">↗</span>
+						</a>
+					))}
+				</div>
+			</section>
+		)}
+
+		<section class="project-skills">
+			<p class="eyebrow">Compétences développées</p>
+			<ul class="technology-list" aria-label="Compétences développées">
+				{project.details.skills.map((skill) => <li>{skill}</li>)}
+			</ul>
+		</section>
+
+		<aside class="project-cta">
+			<p class="eyebrow">Une idée, un projet ?</p>
+			<h2>Et si l'on en parlait ?</h2>
+			<a class="button-link" href="/contact">Me contacter <span aria-hidden="true">→</span></a>
+		</aside>
+	</article>
 </Layout>

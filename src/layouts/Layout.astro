@@ -1,52 +1,38 @@
 ---
 // Layout commun à toutes les pages : <head>, navigation et pied de page.
 import '../styles/global.css';
-import Modal from '../components/Modal';
 
 interface Props {
 	title: string;
+	activeSection?: string;
+	isBureau?: boolean;
 }
 
-const { title } = Astro.props;
+const { title, activeSection = 'Le bureau', isBureau = false } = Astro.props;
 ---
 
 <html lang="fr">
 	<head>
 		<meta charset="utf-8" />
 		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 	</head>
-	<body class="min-h-screen bg-white text-gray-900">
-		<header>
-			<nav class="mx-auto flex max-w-4xl gap-6 p-4">
-				<a href="/">Mon portfolio</a>
-				<a href="/projets">Projets</a>
-			</nav>
+	<body>
+		<header class={isBureau ? 'site-header bureau-header' : 'site-header'}>
+			<div class="site-topline">
+				{!isBureau && <a href="/" class="nav-home">← Retour au bureau</a>}
+				<p class="active-section">{activeSection}</p>
+			</div>
 		</header>
 
-		<main class="mx-auto max-w-4xl p-4">
-			<!-- Slot est un espace destiné à recevoir le contenu du tag <Layout> -->
+		<main class="site-main">
 			<slot />
 		</main>
 
-		<footer class="mx-auto max-w-4xl">
-			<!-- Modale en JavaScript natif : on utilise la balise <dialog> du navigateur -->
-			<button id="open-modal">Démo javascript</button>
-			<dialog id="modal" class="m-auto p-6 backdrop:bg-black/50">
-				<p>Bonjour depuis JavaScript !</p>
-				<button id="close-modal">Fermer</button>
-			</dialog>
-
-			<!-- Modale en React : client:load envoie le JS du composant au navigateur et non à Astro -->
-			<Modal client:load />
+		<footer class="site-footer">
+			<p>© 2026 Portfolio MMI — Lylou Debiais</p>
 		</footer>
-
-		<script>
-			const modal = document.querySelector('#modal') as HTMLDialogElement;
-			document.querySelector('#open-modal')?.addEventListener('click', () => modal.showModal());
-			document.querySelector('#close-modal')?.addEventListener('click', () => modal.close());
-		</script>
 	</body>
 </html>
