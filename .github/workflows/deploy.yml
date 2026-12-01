@@ -71,9 +71,9 @@ jobs:
 
       # Même version de Node que sur votre ordinateur (fichier .node-version).
       - name: Installer Node
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v4
         with:
-          node-version-file: '20'
+          node-version: '20'
           package-manager-cache: false
 
       - name: Installer les dépendances
